@@ -1,3 +1,3 @@
 # nafiza-nela_demo
-this is my first repository.\n
+this is my first repository.
 author - nafiza
